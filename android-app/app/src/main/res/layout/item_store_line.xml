@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:paddingTop="12dp" android:paddingBottom="12dp">
+        <ImageView android:id="@+id/storeImage" android:layout_width="56dp" android:layout_height="56dp"
+            android:background="@drawable/bg_gallery_thumb" android:clipToOutline="true"
+            android:scaleType="fitCenter" android:contentDescription="@null" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:layout_marginStart="14dp" android:layout_marginEnd="10dp" android:orientation="vertical">
+            <TextView android:id="@+id/storeName" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:maxLines="2" android:ellipsize="end"
+                android:textColor="@color/home_title" android:textSize="15sp"
+                android:fontFamily="@font/poppins_medium" />
+            <TextView android:id="@+id/storeQty" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textColor="@color/home_nav_inactive"
+                android:textSize="12sp" />
+        </LinearLayout>
+        <TextView android:id="@+id/storeAmount" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textColor="@color/home_title" android:textSize="15sp"
+            android:fontFamily="@font/poppins_medium" />
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/row_divider" />
+</LinearLayout>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:paddingTop="8dp" android:paddingBottom="8dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <ImageView android:id="@+id/lineImage" android:layout_width="76dp" android:layout_height="76dp"
+            android:background="@drawable/bg_gallery_thumb" android:clipToOutline="true"
+            android:scaleType="fitCenter" android:contentDescription="@null" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:layout_marginStart="12dp" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+                <TextView android:id="@+id/lineName" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:maxLines="2" android:ellipsize="end"
+                    android:textColor="@color/home_title" android:textSize="15sp"
+                    android:fontFamily="@font/poppins_medium" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="Rs. "
+                    android:textColor="@color/home_title" android:textSize="15sp"
+                    android:fontFamily="@font/poppins_bold" />
+                <EditText android:id="@+id/linePrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="44dp" android:maxWidth="96dp"
+                    android:inputType="numberDecimal" android:hint="0" android:gravity="end"
+                    android:maxLines="1" android:padding="4dp" android:background="@null"
+                    android:textColor="@color/home_title" android:textSize="15sp"
+                    android:fontFamily="@font/poppins_bold" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/lineUnitRow" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical" android:visibility="gone">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Unit:"
+                    android:textColor="@color/home_title" android:textSize="14sp" />
+                <Spinner android:id="@+id/lineUnit" android:layout_width="wrap_content" android:layout_height="40dp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:gravity="center_vertical">
+                <TextView android:id="@+id/lineQtyLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="8dp" android:text="Qty:"
+                    android:textColor="@color/home_title" android:textSize="14sp" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_sale_soft" android:gravity="center_vertical">
+                    <TextView android:id="@+id/lineMinus" android:layout_width="36dp" android:layout_height="36dp"
+                        android:gravity="center" android:text="−" android:textSize="18sp"
+                        android:textColor="@color/home_blue" android:clickable="true" android:focusable="true" />
+                    <TextView android:id="@+id/lineQty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="36dp" android:gravity="center"
+                        android:paddingStart="6dp" android:paddingEnd="6dp" android:background="@drawable/bg_sale_qty"
+                        android:textColor="@color/home_title" android:textSize="14sp" />
+                    <EditText android:id="@+id/lineLength" android:layout_width="wrap_content" android:layout_height="36dp"
+                        android:minWidth="52dp" android:maxWidth="80dp" android:gravity="center" android:padding="4dp"
+                        android:inputType="numberDecimal" android:maxLines="1" android:background="@drawable/bg_sale_qty"
+                        android:textColor="@color/home_title" android:textSize="14sp" android:visibility="gone" />
+                    <TextView android:id="@+id/linePlus" android:layout_width="36dp" android:layout_height="36dp"
+                        android:gravity="center" android:text="+" android:textSize="18sp"
+                        android:textColor="@color/home_blue" android:clickable="true" android:focusable="true" />
+                </LinearLayout>
+                <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+                <ImageView android:id="@+id/lineRemove" android:layout_width="36dp" android:layout_height="36dp"
+                    android:padding="11dp" android:src="@drawable/ic_close" android:contentDescription="Remove"
+                    app:tint="@color/home_nav_inactive" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:id="@+id/lineWarn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/notif_dot" android:textSize="12sp"
+        android:visibility="gone" />
+</LinearLayout>
